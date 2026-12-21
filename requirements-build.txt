@@ -1,3 +1,0 @@
-# Dependencias para generar el ejecutable de Windows
--r requirements-gui.txt
-pyinstaller>=6.0
