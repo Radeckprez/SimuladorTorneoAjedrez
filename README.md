@@ -1,2 +1,13 @@
-# SimuladorTorneoAjedrez
-Estima cómo se desarrollaría un torneo Round Robin a una vuelta entre jugadores reales usando sus partidas públicas de Lichess y Chess.com, análisis con Stockfish, un modelo de probabilidades calibrado y 10.000 simulaciones Monte Carlo. Genera un informe en HTML y PDF
+♟️ TorneoAjedrezSim
+Simulador predictivo de torneos de ajedrez Round Robin
+
+Analiza partidas públicas de Chess.com y Lichess para estimar el rendimiento de los participantes, simular enfrentamientos y predecir posibles clasificaciones mediante Stockfish y simulaciones Monte Carlo.
+
+Características
+- Descarga automática de partidas de Chess.com y Lichess.
+- Análisis de jugadores mediante Stockfish.
+- Simulación de torneos Round Robin.
+- Predicción de enfrentamientos individuales.
+- Simulaciones Monte Carlo y estimación del Top N.
+- Generación de informes HTML y PDF.
+- Interfaz gráfica de escritorio.
